@@ -8,14 +8,15 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mis quince años | Magali">
   <meta property="og:description" content="Te invito a celebrar mis quince años el 12 de diciembre de 2026.">
-  <meta property="og:image" content="preview.jpg?v=1">
+  <meta property="og:image" content="https://estas-invitado0.github.io/Magali-mis-xv/preview.jpg?v=5">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="675">
-  <meta property="og:image:alt" content="Invitación de Magali con mármol claro y detalles dorados">
+  <meta property="og:image:alt" content="Invitación de Magali con fondo marmolado claro y texto dorado centrado">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Mis quince años | Magali">
   <meta name="twitter:description" content="Te invito a celebrar mis quince años el 12 de diciembre de 2026.">
-  <meta name="twitter:image" content="preview.jpg?v=1">
+  <meta name="twitter:image" content="https://estas-invitado0.github.io/Magali-mis-xv/preview.jpg?v=5">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
@@ -587,7 +588,7 @@
     }
 
     .rsvp-form button[type="submit"]:disabled {
-      cursor: wait;
+      cursor: not-allowed;
       opacity: .65;
     }
 
@@ -620,6 +621,9 @@
     }
 
     .music-player {
+      --music-panel-inset: 12px;
+      --music-panel-left-padding: 132px;
+      --music-panel-right-padding: 14px;
       position: relative;
       isolation: isolate;
       height: 76px;
@@ -649,13 +653,13 @@
       position: absolute;
       z-index: 1;
       top: 0;
-      right: 12px;
-      left: 12px;
+      right: var(--music-panel-inset);
+      left: var(--music-panel-inset);
       height: 76px;
       overflow: hidden;
       border: 1px solid rgba(176, 138, 60, .2);
       border-radius: 15px 15px 0 0;
-      padding: 9px 14px 0 132px;
+      padding: 9px var(--music-panel-right-padding) 0 var(--music-panel-left-padding);
       background: #f6eedc;
       box-shadow: 0 4px 16px rgba(91, 67, 22, .08);
       transition: top .32s ease, height .32s ease;
@@ -803,20 +807,6 @@
       object-fit: cover;
     }
 
-    .music-album-art::after {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 14px;
-      height: 14px;
-      border: 2px solid #fff;
-      border-radius: 50%;
-      background: #b08a3c;
-      box-shadow: 0 1px 4px rgba(0, 0, 0, .28);
-      content: "";
-      transform: translate(-50%, -50%);
-    }
-
     .music-album-art.is-playing img {
       animation: rotate-album-art 12s linear infinite;
     }
@@ -853,10 +843,10 @@
     .music-player-controls {
       position: absolute;
       top: 50%;
-      right: 14px;
+      right: calc(var(--music-panel-inset) + var(--music-panel-right-padding) + 1px);
+      left: calc(var(--music-panel-inset) + var(--music-panel-left-padding) + 1px);
       z-index: 3;
       display: flex;
-      width: 178px;
       align-items: center;
       justify-content: space-between;
       transform: translateY(-50%);
@@ -1112,20 +1102,14 @@
     }
 
     @media (max-width: 360px) {
+      .music-player {
+        --music-panel-inset: 6px;
+        --music-panel-left-padding: 110px;
+        --music-panel-right-padding: 8px;
+      }
+
       .music-section {
         padding-top: 72px;
-      }
-
-      .music-track-panel {
-        right: 6px;
-        left: 6px;
-        padding-right: 8px;
-        padding-left: 110px;
-      }
-
-      .music-player-controls {
-        right: 8px;
-        width: calc(100% - 122px);
       }
 
       .music-player,
@@ -1424,6 +1408,19 @@
     const rsvpForm = document.getElementById("rsvp-form");
     const rsvpStatus = document.getElementById("rsvp-status");
     const rsvpSubmitButton = rsvpForm.querySelector('button[type="submit"]');
+    const rsvpFirstName = rsvpForm.querySelector('input[name="nombre"]');
+    const rsvpLastName = rsvpForm.querySelector('input[name="apellido"]');
+    let rsvpIsSubmitting = false;
+
+    function updateRsvpSubmitButton() {
+      rsvpSubmitButton.disabled = rsvpIsSubmitting
+        || !rsvpFirstName.value.trim()
+        || !rsvpLastName.value.trim();
+    }
+
+    rsvpFirstName.addEventListener("input", updateRsvpSubmitButton);
+    rsvpLastName.addEventListener("input", updateRsvpSubmitButton);
+    updateRsvpSubmitButton();
 
     rsvpToggle.addEventListener("click", () => {
       const isExpanded = rsvpToggle.getAttribute("aria-expanded") === "true";
@@ -1436,17 +1433,23 @@
 
     rsvpForm.addEventListener("submit", (event) => {
       event.preventDefault();
+      if (rsvpIsSubmitting) return;
       rsvpStatus.className = "rsvp-status";
       rsvpStatus.textContent = "";
 
       if (!rsvpForm.reportValidity()) return;
+      if (!rsvpFirstName.value.trim() || !rsvpLastName.value.trim()) {
+        updateRsvpSubmitButton();
+        return;
+      }
       if (!RSVP_WEB_APP_URL.startsWith("https://script.google.com/macros/s/")) {
         rsvpStatus.classList.add("error");
         rsvpStatus.textContent = "El formulario todavía no está conectado. Avisale a la familia para confirmar.";
         return;
       }
 
-      rsvpSubmitButton.disabled = true;
+      rsvpIsSubmitting = true;
+      updateRsvpSubmitButton();
       rsvpStatus.textContent = "Enviando...";
 
       const payload = new URLSearchParams();
@@ -1459,14 +1462,15 @@
         mode: "no-cors",
         body: payload
       }).then(() => {
-        rsvpStatus.textContent = "Solicitud enviada. La página no puede confirmar el registro; ante cualquier duda, avisá a la familia.";
+        rsvpStatus.textContent = "¡Gracias por confirmar tu asistencia!";
         rsvpForm.reset();
       }).catch((error) => {
         rsvpStatus.classList.add("error");
         rsvpStatus.textContent = "No se pudo enviar. Revisá tu conexión o avisale a la familia.";
         console.error("No se pudo enviar la confirmación de asistencia.", error);
       }).finally(() => {
-        rsvpSubmitButton.disabled = false;
+        rsvpIsSubmitting = false;
+        updateRsvpSubmitButton();
       });
     });
 
