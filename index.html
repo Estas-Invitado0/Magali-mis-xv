@@ -1,1 +1,1653 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffdf8">
+  <title>Mis quince años | Magali</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mis quince años | Magali">
+  <meta property="og:description" content="Te invito a celebrar mis quince años el 12 de diciembre de 2026.">
+  <meta property="og:image" content="preview.jpg?v=1">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:alt" content="Invitación de Magali con mármol claro y detalles dorados">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mis quince años | Magali">
+  <meta name="twitter:description" content="Te invito a celebrar mis quince años el 12 de diciembre de 2026.">
+  <meta name="twitter:image" content="preview.jpg?v=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --gold: #b08a3c;
+      --gold-dark: #866724;
+      --gold-pale: #ead9ae;
+      --ink: #594d36;
+      --paper: #fffdf8;
+      --white: #fff;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: Montserrat, Arial, sans-serif;
+      --script: Allura, "Brush Script MT", cursive;
+    }
 
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--paper);
+    }
+
+    body {
+      position: relative;
+      isolation: isolate;
+      min-width: 0;
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: var(--sans);
+      font-size: 16px;
+      font-weight: 400;
+    }
+
+    body::before {
+      position: fixed;
+      z-index: -1;
+      inset: 0;
+      background-image: url("assets/fondo/fluid_art_hand_painted_background_with_glitter_elements_2503.jpg");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      content: "";
+      opacity: .36;
+      pointer-events: none;
+      -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 8%, transparent 36%, transparent 64%, #000 92%, #000 100%);
+      mask-image: linear-gradient(90deg, #000 0%, #000 8%, transparent 36%, transparent 64%, #000 92%, #000 100%);
+    }
+
+    main {
+      position: relative;
+      z-index: 1;
+    }
+
+    .invitation-shell {
+      position: relative;
+      isolation: isolate;
+    }
+
+    .invitation-shell::before {
+      position: absolute;
+      z-index: 10;
+      inset: 18px;
+      border: 1px solid rgba(176, 138, 60, .28);
+      content: "";
+      pointer-events: none;
+    }
+
+    .particles {
+      position: fixed;
+      z-index: 0;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .particles span {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #b08a3c;
+      box-shadow:
+        0 0 10px rgba(176, 138, 60, .8),
+        0 0 22px rgba(176, 138, 60, .4);
+      opacity: 0;
+      animation: float-particle 10s linear infinite;
+    }
+
+    @keyframes float-particle {
+      0% {
+        transform: translateY(100vh) scale(0);
+        opacity: 0;
+      }
+
+      15% {
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateY(-120px) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    [role="slider"]:focus-visible {
+      outline: 3px solid var(--gold-dark);
+      outline-offset: 4px;
+    }
+
+    .cover,
+    .invitation {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      isolation: isolate;
+    }
+
+    .cover {
+      min-height: 100svh;
+      justify-content: center;
+      overflow: hidden;
+      padding: 28px 24px 36px;
+    }
+
+    .cover-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: min(100%, 460px);
+    }
+
+    .cover-ornament {
+      display: block;
+      width: min(140px, 38vw);
+      height: auto;
+      margin: 0 0 8px;
+      opacity: .8;
+    }
+
+    .cover::after {
+      position: absolute;
+      z-index: -1;
+      top: -105px;
+      left: -95px;
+      width: 290px;
+      height: 390px;
+      border: 1px solid rgba(176, 138, 60, .13);
+      border-radius: 48% 52% 62% 38%;
+      content: "";
+      transform: rotate(28deg);
+      pointer-events: none;
+    }
+
+    .cover-kicker,
+    .section-kicker {
+      margin: 0;
+      color: var(--gold-dark);
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: .22em;
+      line-height: 1.8;
+      text-transform: uppercase;
+    }
+
+    .cover-number {
+      position: relative;
+      margin: 18px 0 0;
+      color: var(--gold);
+      font-family: var(--serif);
+      font-size: clamp(190px, 46vw, 300px);
+      font-weight: 400;
+      letter-spacing: -.08em;
+      line-height: .8;
+    }
+
+    .cover-caption {
+      position: relative;
+      z-index: 1;
+      margin: -35px 0 0;
+      color: var(--gold-dark);
+      font-family: var(--script);
+      font-size: clamp(44px, 10vw, 76px);
+      line-height: 1;
+      transform: rotate(-4deg);
+    }
+
+    .cover-name {
+      margin: 12px 0 0;
+      color: #80652c;
+      font-family: var(--script);
+      font-size: clamp(62px, 12vw, 92px);
+      line-height: 1;
+    }
+
+    .hero-portrait {
+      position: relative;
+      width: min(330px, 78vw);
+      height: min(40svh, 320px);
+      min-height: 230px;
+      margin: 20px auto -4px;
+    }
+
+    .hero-portrait img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center bottom;
+    }
+
+    .invitation-divider {
+      position: relative;
+      z-index: 2;
+      display: block;
+      width: min(72vw, 280px);
+      height: auto;
+      margin: -8px auto -12px;
+      opacity: .72;
+      pointer-events: none;
+    }
+
+    .cover-message {
+      max-width: 330px;
+      margin: 7px 0 0;
+      color: #625944;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .invitation {
+      min-height: 100svh;
+      overflow: hidden;
+      padding: 58px 24px 80px;
+    }
+
+    .section-kicker {
+      margin-bottom: 22px;
+    }
+
+    .date-card {
+      display: grid;
+      width: min(100%, 400px);
+      grid-template-columns: 1fr auto 1fr;
+      grid-template-rows: auto auto;
+      align-items: center;
+      column-gap: 12px;
+      margin: 2px 0 36px;
+      color: var(--gold-dark);
+      font-family: var(--serif);
+      text-transform: uppercase;
+    }
+
+    .date-month {
+      grid-column: 2;
+      grid-row: 1;
+      margin-bottom: 5px;
+      color: var(--gold-dark);
+      font-size: 15px;
+      letter-spacing: .12em;
+    }
+
+    .date-side {
+      grid-row: 2;
+      padding: 8px 4px;
+      font-size: 16px;
+      letter-spacing: .04em;
+    }
+
+    .date-side:nth-of-type(2) {
+      grid-column: 1;
+    }
+
+    .date-side:nth-of-type(4) {
+      grid-column: 3;
+    }
+
+    .date-day {
+      grid-column: 2;
+      grid-row: 2;
+      padding: 0 2px;
+      color: var(--gold);
+      font-size: 48px;
+      line-height: .9;
+    }
+
+    .date-day::before {
+      content: "";
+    }
+
+    .date-side {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+    }
+
+    .date-side span:nth-child(2) {
+      display: none;
+    }
+
+    .date-side:nth-of-type(2) {
+      border-right: 0;
+    }
+
+    .date-side:nth-of-type(4) {
+      border-left: 0;
+    }
+
+    .date-side:nth-of-type(2)::after,
+    .date-side:nth-of-type(4)::before {
+      position: absolute;
+      content: "";
+    }
+
+    .date-side:nth-of-type(2),
+    .date-side:nth-of-type(4) {
+      position: relative;
+    }
+
+    .date-side:nth-of-type(2)::after,
+    .date-side:nth-of-type(4)::before {
+      inset: 0;
+      border-top: 1px solid var(--gold);
+      border-bottom: 1px solid var(--gold);
+      pointer-events: none;
+    }
+
+    .date-side:nth-of-type(2)::after {
+      right: -6px;
+    }
+
+    .date-side:nth-of-type(4)::before {
+      left: -6px;
+    }
+
+    .date-card {
+      position: relative;
+    }
+
+    .countdown-title {
+      margin: 0 0 18px;
+      color: #766b53;
+      font-family: var(--serif);
+      font-size: 28px;
+      font-weight: 500;
+      letter-spacing: .05em;
+    }
+
+    .countdown {
+      display: grid;
+      width: min(100%, 390px);
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin: 0 auto 50px;
+    }
+
+    .count-unit {
+      display: grid;
+      gap: 4px;
+      color: var(--gold-dark);
+    }
+
+    .count-value {
+      font-family: var(--serif);
+      font-size: clamp(30px, 8vw, 42px);
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    .count-label {
+      font-size: 12px;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+
+    .section-block {
+      width: min(100%, 430px);
+      margin-top: 40px;
+    }
+
+    .music-section {
+      width: min(100%, 340px);
+      margin-top: 22px;
+      padding-top: 76px;
+      padding-bottom: 22px;
+    }
+
+    .section-heading {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 12px;
+      color: var(--gold-dark);
+      font-family: var(--serif);
+      font-size: 28px;
+      font-weight: 500;
+      letter-spacing: .05em;
+    }
+
+    .section-icon {
+      display: grid;
+      width: 46px;
+      height: 46px;
+      place-items: center;
+      border: 1px solid rgba(176, 138, 60, .58);
+      border-radius: 50%;
+      color: var(--white);
+      background: linear-gradient(145deg, #d9c184, #a9853c);
+      box-shadow: 0 5px 16px rgba(176, 138, 60, .18);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .section-icon:hover {
+      transform: translateY(-2px) scale(1.05);
+      box-shadow: 0 7px 20px rgba(176, 138, 60, .27);
+    }
+
+    .section-icon svg {
+      width: 21px;
+      height: 21px;
+      fill: currentColor;
+    }
+
+    .section-icon img {
+      display: block;
+      width: 22px;
+      height: 22px;
+      object-fit: contain;
+      filter: brightness(0) invert(1);
+    }
+
+    .attire-icons {
+      display: flex;
+      gap: 9px;
+    }
+
+    .section-subtitle {
+      margin: 0 0 14px;
+      color: #8b7850;
+      font-family: var(--serif);
+      font-size: 21px;
+      font-weight: 500;
+    }
+
+    .section-copy {
+      margin: 0 auto;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .pending-card {
+      margin: 16px auto 0;
+      border: 1px solid rgba(176, 138, 60, .24);
+      border-radius: 18px;
+      padding: 18px 20px;
+      background: rgba(255, 255, 255, .54);
+      color: #84744f;
+      font-family: var(--serif);
+      font-size: 19px;
+      line-height: 1.55;
+    }
+
+    .rsvp-form {
+      display: grid;
+      grid-template-rows: minmax(0, 0fr);
+      width: 100%;
+      margin: 0 auto;
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(-6px);
+      visibility: hidden;
+      transition:
+        grid-template-rows .32s ease,
+        opacity .2s ease,
+        transform .32s ease,
+        margin-top .32s ease,
+        visibility 0s linear .32s;
+    }
+
+    .rsvp-form.is-open {
+      grid-template-rows: minmax(0, 1fr);
+      margin-top: 16px;
+      opacity: 1;
+      transform: translateY(0);
+      visibility: visible;
+      transition:
+        grid-template-rows .32s ease,
+        opacity .2s ease,
+        transform .32s ease,
+        margin-top .32s ease,
+        visibility 0s;
+    }
+
+    .rsvp-form-content {
+      display: grid;
+      min-height: 0;
+      gap: 14px;
+      overflow: hidden;
+      border: 0 solid rgba(176, 138, 60, .24);
+      border-radius: 18px;
+      padding: 0 20px;
+      background: rgba(255, 255, 255, .72);
+      text-align: left;
+      transition: padding .32s ease, border-width .32s ease;
+    }
+
+    .rsvp-form.is-open .rsvp-form-content {
+      border-width: 1px;
+      padding: 18px 20px;
+    }
+
+    .rsvp-form label {
+      display: grid;
+      gap: 7px;
+      color: var(--gold-dark);
+      font-size: 12px;
+      letter-spacing: .06em;
+      text-align: left;
+      text-transform: uppercase;
+    }
+
+    .rsvp-form input {
+      width: 100%;
+      min-height: 46px;
+      border: 1px solid rgba(176, 138, 60, .4);
+      border-radius: 10px;
+      padding: 10px 12px;
+      color: var(--ink);
+      background: rgba(255, 255, 255, .9);
+      font: 16px var(--sans);
+      letter-spacing: normal;
+      text-transform: none;
+    }
+
+    .rsvp-form button[type="submit"] {
+      justify-self: center;
+      min-height: 46px;
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      padding: 0 24px;
+      color: var(--white);
+      background: linear-gradient(145deg, #c5a75d, #a9853c);
+      font: 500 12px var(--sans);
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      box-shadow: 0 5px 16px rgba(176, 138, 60, .2);
+      transition: background .2s ease, box-shadow .2s ease, transform .2s ease;
+      cursor: pointer;
+    }
+
+    .rsvp-form button[type="submit"]:hover:not(:disabled) {
+      background: linear-gradient(145deg, #b08a3c, #866724);
+      box-shadow: 0 7px 20px rgba(176, 138, 60, .3);
+      transform: translateY(-1px);
+    }
+
+    .rsvp-form button[type="submit"]:disabled {
+      cursor: wait;
+      opacity: .65;
+    }
+
+    .rsvp-toggle {
+      margin-top: 16px;
+      font-family: var(--sans);
+      cursor: pointer;
+    }
+
+    .rsvp-status {
+      min-height: 1.5em;
+      margin: 0;
+      color: var(--gold-dark);
+      font-size: 13px;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .rsvp-status.error {
+      color: #9b3d32;
+    }
+
+    .rsvp-honeypot {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+
+    .music-player {
+      position: relative;
+      isolation: isolate;
+      height: 76px;
+    }
+
+    .music-player::before,
+    .music-player::after {
+      position: absolute;
+      z-index: 0;
+      inset: -15px -10px;
+      border-radius: 22px;
+      content: "";
+      pointer-events: none;
+    }
+
+    .music-player::before {
+      background: url("assets/imagenes/perfect-cover-gold.jpg") center / cover no-repeat;
+      filter: blur(20px);
+      opacity: .2;
+    }
+
+    .music-player::after {
+      background: rgba(255, 253, 248, .35);
+    }
+
+    .music-track-panel {
+      position: absolute;
+      z-index: 1;
+      top: 0;
+      right: 12px;
+      left: 12px;
+      height: 76px;
+      overflow: hidden;
+      border: 1px solid rgba(176, 138, 60, .2);
+      border-radius: 15px 15px 0 0;
+      padding: 9px 14px 0 132px;
+      background: #f6eedc;
+      box-shadow: 0 4px 16px rgba(91, 67, 22, .08);
+      transition: top .32s ease, height .32s ease;
+    }
+
+    .music-player.is-playing .music-track-panel {
+      top: -77px;
+      height: 88px;
+    }
+
+    .music-album-name {
+      overflow: hidden;
+      color: var(--gold-dark);
+      font: 500 9px/1.3 var(--sans);
+      letter-spacing: .12em;
+      text-overflow: ellipsis;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .music-track-name {
+      overflow: hidden;
+      margin: 2px 0 8px;
+      color: var(--ink);
+      font: 500 15px/1.15 var(--serif);
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .music-track-time {
+      display: flex;
+      justify-content: space-between;
+      color: #806b3c;
+      font: 10px/1.2 var(--sans);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .music-seek-area {
+      position: relative;
+      height: 14px;
+      margin-top: 3px;
+      border-radius: 999px;
+      cursor: pointer;
+      touch-action: none;
+    }
+
+    .music-seek-area::before,
+    .music-seek-progress,
+    .music-seek-hover {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      height: 4px;
+      border-radius: 999px;
+      transform: translateY(-50%);
+    }
+
+    .music-seek-area::before {
+      right: 0;
+      background: rgba(176, 138, 60, .2);
+      content: "";
+    }
+
+    .music-seek-progress {
+      width: 0;
+      background: linear-gradient(90deg, #d9c184, #a9853c);
+      pointer-events: none;
+    }
+
+    .music-seek-progress::after {
+      position: absolute;
+      top: 50%;
+      right: -5px;
+      width: 10px;
+      height: 10px;
+      border: 2px solid #fffdf8;
+      border-radius: 50%;
+      background: var(--gold-dark);
+      box-shadow: 0 1px 5px rgba(91, 67, 22, .2);
+      content: "";
+      transform: translateY(-50%);
+    }
+
+    .music-seek-hover {
+      width: 0;
+      background: rgba(176, 138, 60, .16);
+      pointer-events: none;
+    }
+
+    .music-ins-time {
+      position: absolute;
+      top: -18px;
+      left: 0;
+      border-radius: 4px;
+      padding: 3px 5px;
+      color: #fff;
+      background: var(--gold-dark);
+      font: 9px/1 var(--sans);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateX(-50%);
+      transition: opacity .12s ease;
+      white-space: nowrap;
+    }
+
+    .music-ins-time.is-visible {
+      opacity: 1;
+    }
+
+    .music-player-card {
+      position: absolute;
+      z-index: 2;
+      inset: 0;
+      height: 76px;
+      border: 1px solid rgba(176, 138, 60, .12);
+      border-radius: 14px;
+      background: rgba(255, 253, 248, .97);
+      box-shadow: 0 8px 20px rgba(91, 67, 22, .12);
+    }
+
+    .music-album-art {
+      position: absolute;
+      z-index: 3;
+      top: -33px;
+      left: 26px;
+      width: 92px;
+      height: 92px;
+      overflow: hidden;
+      border: 6px solid rgba(255, 253, 248, .98);
+      border-radius: 50%;
+      background: #e8d5a5;
+      box-shadow: none;
+      transition: top .32s ease;
+    }
+
+    .music-player.is-playing .music-album-art {
+      top: -45px;
+    }
+
+    .music-album-art img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .music-album-art::after {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 14px;
+      height: 14px;
+      border: 2px solid #fff;
+      border-radius: 50%;
+      background: #b08a3c;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, .28);
+      content: "";
+      transform: translate(-50%, -50%);
+    }
+
+    .music-album-art.is-playing img {
+      animation: rotate-album-art 12s linear infinite;
+    }
+
+    @keyframes rotate-album-art {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .music-buffer {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: var(--gold-dark);
+      background: rgba(255, 253, 248, .78);
+      font: 500 10px var(--sans);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .12s ease;
+    }
+
+    .music-album-art.is-buffering img {
+      opacity: .3;
+      filter: blur(2px);
+    }
+
+    .music-album-art.is-buffering .music-buffer {
+      opacity: 1;
+    }
+
+    .music-player-controls {
+      position: absolute;
+      top: 50%;
+      right: 14px;
+      z-index: 3;
+      display: flex;
+      width: 178px;
+      align-items: center;
+      justify-content: space-between;
+      transform: translateY(-50%);
+    }
+
+    .music-transport {
+      display: grid;
+      width: 44px;
+      height: 44px;
+      place-items: center;
+      border: 0;
+      border-radius: 50%;
+      color: rgba(134, 103, 36, .78);
+      background: transparent;
+      box-shadow: none;
+      cursor: pointer;
+      transition: color .2s ease, background-color .2s ease, transform .2s ease;
+    }
+
+    .music-transport:hover {
+      color: var(--gold-dark);
+      background: rgba(176, 138, 60, .1);
+      transform: translateY(-1px);
+    }
+
+    .music-transport svg {
+      width: 23px;
+      height: 23px;
+      fill: currentColor;
+    }
+
+    .music-play {
+      width: 50px;
+      height: 50px;
+      color: var(--gold-dark);
+    }
+
+    .music-play:hover {
+      background: rgba(176, 138, 60, .1);
+    }
+
+    .music-play svg {
+      width: 27px;
+      height: 27px;
+    }
+
+    .music-status {
+      position: absolute;
+      top: calc(100% + 6px);
+      right: 0;
+      left: 0;
+      margin: 0;
+      color: var(--gold-dark);
+      font: 11px/1.4 var(--sans);
+      text-align: center;
+    }
+
+    .details {
+      width: min(100%, 430px);
+      border-top: 1px solid var(--gold-pale);
+      padding: 30px 12px 0;
+    }
+
+    .detail-heading {
+      margin: 0 0 13px;
+      color: var(--gold-dark);
+      font-family: var(--serif);
+      font-size: 28px;
+      font-weight: 500;
+      letter-spacing: .04em;
+    }
+
+    .venue {
+      margin: 0 0 18px;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .gold-link {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      padding: 0 22px;
+      color: var(--white);
+      background: linear-gradient(145deg, #c5a75d, #a9853c);
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: .09em;
+      text-decoration: none;
+      text-transform: uppercase;
+      box-shadow: 0 5px 16px rgba(176, 138, 60, .2);
+      transition: background .2s ease, box-shadow .2s ease, transform .2s ease;
+    }
+
+    .section-block > .gold-link {
+      margin-top: 16px;
+    }
+
+    .gold-link:hover,
+    .gold-link:focus-visible {
+      color: var(--white);
+      background: linear-gradient(145deg, #b08a3c, #866724);
+      box-shadow: 0 7px 20px rgba(176, 138, 60, .3);
+      transform: translateY(-1px);
+    }
+
+    .gift {
+      margin-top: 38px;
+    }
+
+    .gift-panel {
+      border: 1px solid rgba(176, 138, 60, .24);
+      border-radius: 20px;
+      padding: 22px 18px;
+      background: rgba(255, 255, 255, .54);
+    }
+
+    .gift-copy {
+      margin: 0 auto 12px;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .alias-placeholder {
+      display: inline-block;
+      min-width: 190px;
+      border: 1px dashed rgba(176, 138, 60, .65);
+      border-radius: 4px;
+      padding: 11px 20px;
+      color: #92783d;
+      font-family: var(--serif);
+      font-size: 18px;
+      letter-spacing: .06em;
+    }
+
+    .alias-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 6px;
+      border: 1px solid rgba(176, 138, 60, .36);
+      border-radius: 14px;
+      padding: 8px 10px 8px 16px;
+      color: var(--gold-dark);
+      background: linear-gradient(135deg, #fffefa, #f5edd9);
+      font-family: var(--serif);
+      font-size: 19px;
+      letter-spacing: .04em;
+    }
+
+    .copy-btn {
+      display: grid;
+      width: 44px;
+      height: 44px;
+      place-items: center;
+      border: 1px solid var(--gold);
+      border-radius: 10px;
+      color: var(--white);
+      background: linear-gradient(145deg, #c5a75d, #a9853c);
+      box-shadow: 0 3px 10px rgba(176, 138, 60, .2);
+      transition: background .2s ease, box-shadow .2s ease, transform .2s ease;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover {
+      background: linear-gradient(145deg, #b08a3c, #866724);
+      box-shadow: 0 5px 14px rgba(176, 138, 60, .3);
+      transform: translateY(-1px);
+    }
+
+    .copy-btn svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .closing {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 48px 0 0;
+      color: var(--gold-dark);
+      font-family: var(--script);
+      font-size: 42px;
+      line-height: 1;
+    }
+
+    .closing-ornament {
+      display: block;
+      width: min(86vw, 430px);
+      height: auto;
+      margin-bottom: 8px;
+      opacity: .78;
+    }
+
+    .closing-script {
+      margin: 14px 0 0;
+    }
+
+    .closing-copy {
+      max-width: 380px;
+      margin: 14px 0 0;
+      color: #766b53;
+      font-family: var(--serif);
+      font-size: clamp(22px, 5.5vw, 28px);
+      font-weight: 500;
+      letter-spacing: .015em;
+      line-height: 1.3;
+    }
+
+    @media (max-width: 480px) {
+      .invitation-shell::before {
+        inset: 12px;
+      }
+
+      .cover {
+        padding: 24px 22px 34px;
+      }
+
+      .cover-content {
+        width: 100%;
+      }
+
+      .cover-number {
+        font-size: clamp(190px, 52vw, 250px);
+      }
+
+      .cover-caption {
+        margin-top: -26px;
+      }
+
+      .cover-name {
+        margin-top: 8px;
+        font-size: clamp(62px, 17vw, 82px);
+      }
+
+      .invitation {
+        padding: 45px 22px 58px;
+      }
+
+      .hero-portrait {
+        width: min(300px, 78vw);
+        height: min(34svh, 280px);
+        min-height: 200px;
+      }
+
+      .countdown {
+        margin-bottom: 38px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .music-section {
+        padding-top: 72px;
+      }
+
+      .music-track-panel {
+        right: 6px;
+        left: 6px;
+        padding-right: 8px;
+        padding-left: 110px;
+      }
+
+      .music-player-controls {
+        right: 8px;
+        width: calc(100% - 122px);
+      }
+
+      .music-player,
+      .music-player-card {
+        height: 68px;
+      }
+
+      .music-track-panel {
+        height: 68px;
+      }
+
+      .music-player.is-playing .music-track-panel {
+        height: 88px;
+      }
+
+      .music-transport {
+        width: 40px;
+        height: 40px;
+      }
+
+      .music-transport svg {
+        width: 21px;
+        height: 21px;
+      }
+
+      .music-play {
+        width: 48px;
+        height: 48px;
+      }
+
+      .music-play svg {
+        width: 25px;
+        height: 25px;
+      }
+
+      .music-album-art {
+        top: -30px;
+        left: 14px;
+        width: 82px;
+        height: 82px;
+      }
+
+      .music-player.is-playing .music-album-art {
+        top: -38px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .rsvp-form,
+      .rsvp-form.is-open {
+        transform: none;
+        transition: none;
+      }
+
+      .particles {
+        display: none;
+      }
+
+      .music-album-art.is-playing img {
+        animation: none !important;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="particles" aria-hidden="true">
+    <span style="left:5%; animation-delay:0s;"></span>
+    <span style="left:15%; animation-delay:2s;"></span>
+    <span style="left:25%; animation-delay:4s;"></span>
+    <span style="left:35%; animation-delay:1s;"></span>
+    <span style="left:45%; animation-delay:3s;"></span>
+    <span style="left:55%; animation-delay:5s;"></span>
+    <span style="left:65%; animation-delay:2s;"></span>
+    <span style="left:75%; animation-delay:6s;"></span>
+    <span style="left:85%; animation-delay:1s;"></span>
+    <span style="left:95%; animation-delay:4s;"></span>
+    <span style="left:10%; animation-delay:7s;"></span>
+    <span style="left:30%; animation-delay:8s;"></span>
+    <span style="left:50%; animation-delay:9s;"></span>
+    <span style="left:70%; animation-delay:10s;"></span>
+    <span style="left:90%; animation-delay:11s;"></span>
+  </div>
+  <main>
+    <div class="invitation-shell">
+      <section class="cover" aria-labelledby="cover-title">
+      <div class="cover-content">
+        <img class="cover-ornament" src="assets/decoraciones/floron-dorado.webp" alt="" aria-hidden="true">
+        <p class="cover-kicker">Estás invitado/a</p>
+        <h1 class="cover-number" id="cover-title">15</h1>
+        <p class="cover-caption">mis quince años</p>
+        <p class="cover-name">Magali</p>
+        <p class="cover-message">Te invito a celebrar este día tan especial junto a mi familia y mis seres queridos.</p>
+
+        <section class="music-section" aria-label="Reproductor de música">
+          <div class="music-player" id="music-player">
+            <div class="music-track-panel" id="music-track-panel" aria-hidden="true" inert>
+              <div class="music-album-name">Divide</div>
+              <div class="music-track-name">Perfect · Ed Sheeran</div>
+              <div class="music-track-time">
+                <span id="music-current-time">00:00</span>
+                <span id="music-duration">00:00</span>
+              </div>
+              <div class="music-seek-area" id="music-seek-area" role="slider" aria-label="Posición de la canción" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="00:00 / 00:00" tabindex="0">
+                <div class="music-seek-hover" id="music-seek-hover"></div>
+                <div class="music-seek-progress" id="music-seek-progress"></div>
+                <span class="music-ins-time" id="music-ins-time" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="music-player-card">
+              <div class="music-album-art" id="music-album-art" aria-hidden="true">
+                <img src="assets/imagenes/perfect-cover-gold.jpg" alt="">
+                <span class="music-buffer" id="music-buffer">Cargando...</span>
+              </div>
+              <div class="music-player-controls">
+                <button class="music-transport" id="skip-backward" type="button" aria-label="Retroceder 10 segundos">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 5v14L3 12l8.5-7zm9 0v14L12 12l8.5-7z"/></svg>
+                </button>
+                <button class="music-transport music-play" id="play-pause" type="button" aria-label="Reproducir música">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                </button>
+                <button class="music-transport" id="skip-forward" type="button" aria-label="Adelantar 10 segundos">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.5 5v14l8.5-7-8.5-7zm-9 0v14l8.5-7-8.5-7z"/></svg>
+                </button>
+              </div>
+            </div>
+            <audio id="audio" preload="metadata" hidden>
+              <source src="assets/musica/perfect.mp3" type="audio/mpeg">
+            </audio>
+            <p class="music-status" id="music-status" role="status" aria-live="polite"></p>
+          </div>
+        </section>
+
+        <div class="hero-portrait">
+          <img
+            src="assets/imagenes/quinceanera-dorada.webp"
+            alt="Ilustración de una quinceañera con vestido dorado"
+            fetchpriority="high"
+          >
+        </div>
+      </div>
+      </section>
+
+      <img class="invitation-divider" src="assets/decoraciones/filigrana-delicada.webp" alt="" aria-hidden="true">
+
+      <section class="invitation" id="invitacion" aria-label="Detalles de la celebración">
+      <p class="section-kicker">Agendá la fecha</p>
+
+      <div class="date-card" aria-label="Sábado 12 de diciembre de 2026">
+        <span class="date-month">DIC</span>
+        <span class="date-side">Sábado</span>
+        <span class="date-day">12</span>
+        <span class="date-side">2026</span>
+      </div>
+
+      <h3 class="countdown-title">¿Cuánto falta?</h3>
+      <div class="countdown" aria-label="Cuenta regresiva">
+        <div class="count-unit"><span class="count-value" id="days">00</span><span class="count-label">Días</span></div>
+        <div class="count-unit"><span class="count-value" id="hours">00</span><span class="count-label">Horas</span></div>
+        <div class="count-unit"><span class="count-value" id="minutes">00</span><span class="count-label">Minutos</span></div>
+        <div class="count-unit"><span class="count-value" id="seconds">00</span><span class="count-label">Segundos</span></div>
+      </div>
+
+      <section class="section-block" aria-labelledby="party-title">
+        <h3 class="section-heading" id="party-title">
+          <span class="section-icon" aria-hidden="true">
+            <img src="https://github.com/NachoMis18/Estas-invitado-a/releases/download/cosas/tostada.png" alt="">
+          </span>
+          Fiesta
+        </h3>
+        <p class="section-subtitle">¡Celebremos juntos!</p>
+        <p class="section-copy"><strong>Horario:</strong> 21:00 hs puntual</p>
+        <p class="section-copy">Te espero en el Salón Divina Misericordia, en Calle Hipólito Yrigoyen 224 (O), Chimbas, para compartir una noche inolvidable.</p>
+        <a class="gold-link" href="https://maps.app.goo.gl/H7DNgJNeKEJFVFqc7" target="_blank" rel="noopener noreferrer">¿Cómo llegar?</a>
+      </section>
+
+      <section class="section-block" aria-labelledby="attire-title">
+        <h3 class="section-heading" id="attire-title">
+          <span class="attire-icons" aria-hidden="true">
+            <span class="section-icon">
+              <img src="https://github.com/kalattods23/misaudios/releases/download/test/icons8-vestido-de-novia-64.png" alt="">
+            </span>
+            <span class="section-icon">
+              <img src="https://github.com/NachoMis18/Estas-invitado-a/releases/download/cosas/hombre.1.png" alt="">
+            </span>
+          </span>
+          Vestimenta
+        </h3>
+        <p class="section-subtitle">Código de vestimenta: formal sport</p>
+      </section>
+
+      <section class="section-block" aria-labelledby="rsvp-title">
+        <h3 class="section-heading" id="rsvp-title">
+          <span class="section-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M7 2h2v2h6V2h2v2h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3V2zm13 8H4v10h16V10zM4 6v2h16V6h-3v2h-2V6H9v2H7V6H4zm5 8 2 2 4-4 1.4 1.4-5.4 5.4-3.4-3.4L9 14z"/></svg>
+          </span>
+          Confirmá tu asistencia
+        </h3>
+        <p class="section-copy">Completá tus datos para confirmar que nos acompañás.</p>
+        <button class="gold-link rsvp-toggle" id="rsvp-toggle" type="button" aria-expanded="false" aria-controls="rsvp-form">
+          Confirmar asistencia
+        </button>
+        <form class="rsvp-form" id="rsvp-form" aria-hidden="true" inert>
+          <div class="rsvp-form-content">
+            <label for="guest-first-name">Nombre
+              <input id="guest-first-name" name="nombre" type="text" autocomplete="given-name" maxlength="80" required>
+            </label>
+            <label for="guest-last-name">Apellido
+              <input id="guest-last-name" name="apellido" type="text" autocomplete="family-name" maxlength="80" required>
+            </label>
+            <label class="rsvp-honeypot" aria-hidden="true" tabindex="-1">Sitio web
+              <input name="website" type="text" tabindex="-1" autocomplete="off">
+            </label>
+            <button type="submit">Enviar confirmación</button>
+            <p class="rsvp-status" id="rsvp-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+
+      <section class="section-block" aria-labelledby="photos-title">
+        <h3 class="section-heading" id="photos-title">
+          <span class="section-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20 5h-3.2l-1.8-2H8L6.2 5H3a2 2 0 00-2 2v12a2 2 0 002 2h18a2 2 0 002-2V7a2 2 0 00-2-2zm-8 14a5 5 0 115-5 5 5 0 01-5 5z"/></svg>
+          </span>
+          Colaboración de fotos
+        </h3>
+        <p class="section-subtitle">Compartí tus recuerdos de la noche</p>
+        <p class="section-copy">Subí tus fotos y videos a la carpeta compartida.</p>
+        <a
+          class="gold-link"
+          href="https://drive.google.com/drive/folders/1M7izJzIG2Jy01syvDgH4A8_cjEvguhFN"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Subir fotos y videos</a>
+      </section>
+
+      <section class="section-block" aria-labelledby="gift-title">
+        <h3 class="section-heading" id="gift-title">
+          <span class="section-icon" aria-hidden="true">
+            <img src="https://github.com/NachoMis18/Estas-invitado-a/releases/download/cosas/regalo.png" alt="">
+          </span>
+          Regalo
+        </h3>
+        <div class="gift-panel">
+          <p class="gift-copy">Tu presencia es lo más importante. Si deseas hacerme un regalo, aquí está mi alias.</p>
+          <div class="alias-box">
+            <span id="gift-alias">Magaliestrella.01</span>
+            <button class="copy-btn" type="button" id="copy-alias" aria-label="Copiar alias Magaliestrella.01">
+              <svg viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div class="closing">
+        <img class="closing-ornament" src="assets/decoraciones/cenefa-ornamental.webp" alt="" aria-hidden="true">
+        <p class="closing-script">¡Los espero!</p>
+        <p class="closing-copy">Para festejar una gran noche juntos</p>
+      </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const copyAliasButton = document.getElementById("copy-alias");
+    const giftAlias = document.getElementById("gift-alias");
+
+    copyAliasButton.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(giftAlias.textContent.trim());
+        copyAliasButton.setAttribute("aria-label", "Alias copiado");
+        copyAliasButton.querySelector("svg").style.opacity = ".55";
+        setTimeout(() => {
+          copyAliasButton.setAttribute("aria-label", "Copiar alias Magaliestrella.01");
+          copyAliasButton.querySelector("svg").style.opacity = "";
+        }, 1500);
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(giftAlias);
+        window.getSelection().removeAllRanges();
+        window.getSelection().addRange(range);
+      }
+    });
+
+    const RSVP_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwl6wzaCVeNfwVxSX8eBvhTOrSNSCkPz3D13zby04nNfHaFPs7i9kEiaI8JHf9FZ8Vs5w/exec";
+    const rsvpToggle = document.getElementById("rsvp-toggle");
+    const rsvpForm = document.getElementById("rsvp-form");
+    const rsvpStatus = document.getElementById("rsvp-status");
+    const rsvpSubmitButton = rsvpForm.querySelector('button[type="submit"]');
+
+    rsvpToggle.addEventListener("click", () => {
+      const isExpanded = rsvpToggle.getAttribute("aria-expanded") === "true";
+      rsvpToggle.setAttribute("aria-expanded", String(!isExpanded));
+      rsvpForm.setAttribute("aria-hidden", String(isExpanded));
+      rsvpForm.inert = isExpanded;
+      rsvpForm.classList.toggle("is-open", !isExpanded);
+      if (!isExpanded) rsvpForm.querySelector("input[name='nombre']").focus();
+    });
+
+    rsvpForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      rsvpStatus.className = "rsvp-status";
+      rsvpStatus.textContent = "";
+
+      if (!rsvpForm.reportValidity()) return;
+      if (!RSVP_WEB_APP_URL.startsWith("https://script.google.com/macros/s/")) {
+        rsvpStatus.classList.add("error");
+        rsvpStatus.textContent = "El formulario todavía no está conectado. Avisale a la familia para confirmar.";
+        return;
+      }
+
+      rsvpSubmitButton.disabled = true;
+      rsvpStatus.textContent = "Enviando...";
+
+      const payload = new URLSearchParams();
+      for (const [key, value] of new FormData(rsvpForm).entries()) {
+        payload.set(key, String(value).trim());
+      }
+
+      fetch(RSVP_WEB_APP_URL, {
+        method: "POST",
+        mode: "no-cors",
+        body: payload
+      }).then(() => {
+        rsvpStatus.textContent = "Solicitud enviada. La página no puede confirmar el registro; ante cualquier duda, avisá a la familia.";
+        rsvpForm.reset();
+      }).catch((error) => {
+        rsvpStatus.classList.add("error");
+        rsvpStatus.textContent = "No se pudo enviar. Revisá tu conexión o avisale a la familia.";
+        console.error("No se pudo enviar la confirmación de asistencia.", error);
+      }).finally(() => {
+        rsvpSubmitButton.disabled = false;
+      });
+    });
+
+    const eventDate = new Date("2026-12-12T21:00:00-03:00");
+    const musicPlayer = document.getElementById("music-player");
+    const musicTrackPanel = document.getElementById("music-track-panel");
+    const audio = document.getElementById("audio");
+    const playButton = document.getElementById("play-pause");
+    const playIcon = playButton.querySelector("path");
+    const albumArt = document.getElementById("music-album-art");
+    const seekArea = document.getElementById("music-seek-area");
+    const seekProgress = document.getElementById("music-seek-progress");
+    const seekHover = document.getElementById("music-seek-hover");
+    const insTime = document.getElementById("music-ins-time");
+    const currentTimeDisplay = document.getElementById("music-current-time");
+    const durationDisplay = document.getElementById("music-duration");
+    const musicStatus = document.getElementById("music-status");
+    let isSeeking = false;
+
+    function formatTime(seconds) {
+      if (!Number.isFinite(seconds)) return "00:00";
+      const minutes = Math.floor(seconds / 60);
+      const remainder = Math.floor(seconds % 60);
+      return `${minutes}:${String(remainder).padStart(2, "0")}`;
+    }
+
+    function setPlayState(playing) {
+      playIcon.setAttribute("d", playing
+        ? "M6 5h4v14H6z M14 5h4v14h-4z"
+        : "M8 5v14l11-7z");
+      playButton.setAttribute("aria-label", playing ? "Pausar música" : "Reproducir música");
+      musicPlayer.classList.toggle("is-playing", playing);
+      albumArt.classList.toggle("is-playing", playing);
+      musicTrackPanel.setAttribute("aria-hidden", String(!playing));
+      musicTrackPanel.inert = !playing;
+    }
+
+    function updateAudioProgress() {
+      const duration = audio.duration;
+      const currentTime = Number.isFinite(audio.currentTime) ? audio.currentTime : 0;
+      const percentage = Number.isFinite(duration) && duration > 0
+        ? Math.min(100, (currentTime / duration) * 100)
+        : 0;
+
+      currentTimeDisplay.textContent = formatTime(currentTime);
+      durationDisplay.textContent = formatTime(duration);
+      seekProgress.style.width = `${percentage}%`;
+      seekArea.setAttribute("aria-valuenow", String(Math.round(percentage)));
+      seekArea.setAttribute(
+        "aria-valuetext",
+        `${formatTime(currentTime)} / ${formatTime(duration)}`
+      );
+    }
+
+    playButton.addEventListener("click", async () => {
+      if (!audio.currentSrc) {
+        musicStatus.textContent = "La canción estará disponible próximamente.";
+        return;
+      }
+
+      if (audio.paused) {
+        try {
+          musicStatus.textContent = "";
+          await audio.play();
+        } catch (error) {
+          if (error && error.name === "AbortError") return;
+          musicStatus.textContent = "No se pudo reproducir la canción. Intenta nuevamente.";
+          console.error("No se pudo reproducir el audio:", error);
+        }
+      } else {
+        audio.pause();
+      }
+    });
+
+    document.getElementById("skip-backward").addEventListener("click", () => {
+      if (audio.duration) audio.currentTime = Math.max(0, audio.currentTime - 10);
+    });
+
+    document.getElementById("skip-forward").addEventListener("click", () => {
+      if (audio.duration) audio.currentTime = Math.min(audio.duration, audio.currentTime + 10);
+    });
+
+    audio.addEventListener("play", () => setPlayState(true));
+    audio.addEventListener("pause", () => setPlayState(false));
+    audio.addEventListener("loadedmetadata", () => {
+      musicStatus.textContent = "";
+      updateAudioProgress();
+    });
+    audio.addEventListener("durationchange", updateAudioProgress);
+    audio.addEventListener("timeupdate", updateAudioProgress);
+    audio.addEventListener("waiting", () => albumArt.classList.add("is-buffering"));
+    audio.addEventListener("playing", () => {
+      albumArt.classList.remove("is-buffering");
+      musicStatus.textContent = "";
+    });
+    audio.addEventListener("canplay", () => albumArt.classList.remove("is-buffering"));
+    audio.addEventListener("error", () => {
+      setPlayState(false);
+      albumArt.classList.remove("is-buffering");
+      musicStatus.textContent = "No se pudo cargar la canción. Intenta nuevamente más tarde.";
+    });
+    audio.addEventListener("ended", () => {
+      setPlayState(false);
+      audio.currentTime = 0;
+      updateAudioProgress();
+    });
+
+    function seekAudio(clientX) {
+      if (!Number.isFinite(audio.duration) || audio.duration <= 0) return;
+      const bounds = seekArea.getBoundingClientRect();
+      if (bounds.width <= 0) return;
+      const percentage = Math.max(0, Math.min(1, (clientX - bounds.left) / bounds.width));
+      audio.currentTime = percentage * audio.duration;
+    }
+
+    function showSeekPreview(clientX) {
+      if (!Number.isFinite(audio.duration) || audio.duration <= 0) return;
+      const bounds = seekArea.getBoundingClientRect();
+      if (bounds.width <= 0) return;
+      const percentage = Math.max(0, Math.min(1, (clientX - bounds.left) / bounds.width));
+      seekHover.style.width = `${percentage * 100}%`;
+      insTime.style.left = `${percentage * 100}%`;
+      insTime.textContent = formatTime(percentage * audio.duration);
+      insTime.classList.add("is-visible");
+    }
+
+    function hideSeekPreview() {
+      isSeeking = false;
+      insTime.classList.remove("is-visible");
+    }
+
+    seekArea.addEventListener("pointerdown", (event) => {
+      if (!Number.isFinite(audio.duration) || audio.duration <= 0) return;
+      isSeeking = true;
+      seekArea.setPointerCapture(event.pointerId);
+      seekAudio(event.clientX);
+      showSeekPreview(event.clientX);
+    });
+    seekArea.addEventListener("pointermove", (event) => {
+      showSeekPreview(event.clientX);
+      if (isSeeking) seekAudio(event.clientX);
+    });
+    seekArea.addEventListener("pointerup", hideSeekPreview);
+    seekArea.addEventListener("pointercancel", hideSeekPreview);
+    seekArea.addEventListener("pointerleave", () => {
+      if (!isSeeking) insTime.classList.remove("is-visible");
+    });
+    seekArea.addEventListener("keydown", (event) => {
+      if (!Number.isFinite(audio.duration) || audio.duration <= 0) return;
+      if (event.key === "ArrowRight") {
+        event.preventDefault();
+        audio.currentTime = Math.min(audio.duration, audio.currentTime + 5);
+      } else if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        audio.currentTime = Math.max(0, audio.currentTime - 5);
+      } else if (event.key === "Home") {
+        event.preventDefault();
+        audio.currentTime = 0;
+      } else if (event.key === "End") {
+        event.preventDefault();
+        audio.currentTime = audio.duration;
+      }
+    });
+    setPlayState(false);
+
+    function updateCountdown() {
+      const remaining = Math.max(0, eventDate.getTime() - Date.now());
+      const units = {
+        days: Math.floor(remaining / 86400000),
+        hours: Math.floor((remaining / 3600000) % 24),
+        minutes: Math.floor((remaining / 60000) % 60),
+        seconds: Math.floor((remaining / 1000) % 60),
+      };
+
+      Object.entries(units).forEach(([unit, value]) => {
+        document.getElementById(unit).textContent = String(value).padStart(2, "0");
+      });
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
