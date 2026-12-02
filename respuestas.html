@@ -114,6 +114,7 @@
     .status { min-height: 1.5em; margin: 12px 0 0; color: #766b53; font-size: .9rem; }
     .status.error { color: #9b3d32; }
     .list-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+    .list-actions { display: flex; flex-wrap: wrap; gap: 8px; }
     .list-heading h2 { margin: 0; }
     .list-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-bottom: 14px; color: #766b53; font-size: .9rem; }
     .count { color: var(--gold-dark); font-weight: 600; }
@@ -152,7 +153,10 @@
     <section class="card" id="attendance-panel" aria-labelledby="attendance-title" hidden>
       <div class="list-heading">
         <h2 id="attendance-title">Confirmaciones</h2>
-        <button id="logout-button" type="button">Cerrar</button>
+        <div class="list-actions">
+          <button id="download-button" type="button">Descargar planilla</button>
+          <button id="logout-button" type="button">Cerrar</button>
+        </div>
       </div>
       <div class="list-meta">
         <span id="attendance-count" class="count">0 respuestas</span>
@@ -180,6 +184,8 @@
     const attendanceCount = document.getElementById("attendance-count");
     const refreshStatus = document.getElementById("refresh-status");
     const panelStatus = document.getElementById("panel-status");
+    const downloadButton = document.getElementById("download-button");
+    let loadedRows = [];
     let refreshTimer;
     let requestTimeout;
 
@@ -195,6 +201,7 @@
         return;
       }
 
+      loadedRows = result.rows;
       renderRows(result.rows);
       loginForm.hidden = true;
       attendancePanel.hidden = false;
@@ -228,6 +235,26 @@
         attendanceRows.appendChild(row);
       }
     }
+
+    downloadButton.addEventListener("click", () => {
+      const rows = [
+        ["Fecha", "Nombre", "Apellido"],
+        ...[...loadedRows].reverse().map((item) => [item.date, item.firstName, item.lastName])
+      ];
+      const csv = "\uFEFF" + rows.map((row) => row.map((value) => {
+        let cell = String(value ?? "");
+        if (/^[=+\-@\t\r]/.test(cell)) cell = `'${cell}`;
+        return `"${cell.replace(/"/g, '""')}"`;
+      }).join(",")).join("\r\n");
+      const url = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "confirmaciones-magali.csv";
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
 
     function loadRows() {
       const isInitialLoad = !loginForm.hidden;
@@ -277,6 +304,7 @@
       document.getElementById("rsvp-data-request")?.remove();
       attendanceRows.replaceChildren();
       document.getElementById("access-code").value = "";
+      loadedRows = [];
       loginForm.hidden = false;
       attendancePanel.hidden = true;
       loginStatus.textContent = "";
